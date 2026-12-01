@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "siteName": "Next.js Template",
+    "titleTemplate": "%s | Next.js Template",
+    "defaultTitle": "Next.js Template",
+    "defaultDescription": "Template Next.js com App Router, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, Zod, i18n nativo e SEO.",
+    "home": {
+      "title": "Início",
+      "description": "Base estruturada em Next.js seguindo arquitetura por features, i18n nativo, cache, validação com Zod e SEO."
+    },
+    "notFound": {
+      "title": "Página não encontrada",
+      "description": "A página que procuras não existe ou foi movida."
+    }
+  },
+  "theme": {
+    "toggleLabel": "Alternar tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema"
+  },
+  "network": {
+    "offlineTitle": "Sem ligação à internet",
+    "offlineDescription": "Algumas ações podem ficar indisponíveis até a ligação voltar.",
+    "onlineTitle": "Ligação restabelecida",
+    "onlineDescription": "Estás novamente online."
+  },
+  "language": {
+    "label": "Idioma",
+    "pt": "Português",
+    "en": "Inglês"
+  },
+  "pwa": {
+    "installButton": "Instalar app",
+    "iosInstallTitle": "Instalar no iOS",
+    "iosInstallDescription": "Toca em Partilhar e depois em \"Adicionar ao ecrã principal\"."
+  },
+  "home": {
+    "badge": "Next.js App Router Template",
+    "title": "Arquitetura pronta para escalar por features",
+    "description": "Projeto configurado com i18n nativo, tema claro/escuro, React Query, estado de rede, validação Zod e SEO desde o início.",
+    "statusOnline": "Online",
+    "statusOffline": "Offline",
+    "architectureTitle": "Pilares incluídos",
+    "architectureDescription": "Estrutura alinhada com o AGENTS.md para iniciar novos módulos de domínio rapidamente.",
+    "pillars": {
+      "i18n": {
+        "title": "i18n Nativo",
+        "description": "Rotas em [lang], proxy.ts e dicionários tipados para pt e en."
+      },
+      "providers": {
+        "title": "Providers Centralizados",
+        "description": "ThemeProvider, QueryProvider, NetworkProvider e Toaster via Sonner."
+      },
+      "seo": {
+        "title": "SEO Completo",
+        "description": "Metadata API com alternates hreflang, sitemap.ts, robots.ts e JSON-LD."
+      },
+      "validation": {
+        "title": "Validação e Mocks",
+        "description": "Schemas com Zod, env validado no arranque e suporte a mocks com Faker."
+      }
+    }
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "Não foi possível encontrar o recurso solicitado.",
+    "backHome": "Voltar ao início"
+  }
+}

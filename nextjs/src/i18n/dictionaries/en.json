@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "siteName": "Next.js Template",
+    "titleTemplate": "%s | Next.js Template",
+    "defaultTitle": "Next.js Template",
+    "defaultDescription": "Next.js template with App Router, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, Zod, native i18n, and SEO.",
+    "home": {
+      "title": "Home",
+      "description": "Structured Next.js foundation following feature-based architecture, native i18n, caching, Zod validation, and SEO."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you are looking for does not exist or has been moved."
+    }
+  },
+  "theme": {
+    "toggleLabel": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "network": {
+    "offlineTitle": "You are offline",
+    "offlineDescription": "Some actions may be unavailable until your connection returns.",
+    "onlineTitle": "Connection restored",
+    "onlineDescription": "You are back online."
+  },
+  "language": {
+    "label": "Language",
+    "pt": "Portuguese",
+    "en": "English"
+  },
+  "pwa": {
+    "installButton": "Install app",
+    "iosInstallTitle": "Install on iOS",
+    "iosInstallDescription": "Tap Share and then \"Add to Home Screen\"."
+  },
+  "home": {
+    "badge": "Next.js App Router Template",
+    "title": "Feature-based architecture ready to scale",
+    "description": "Project configured with native i18n, light/dark theme, React Query, network status, Zod validation, and SEO from day one.",
+    "statusOnline": "Online",
+    "statusOffline": "Offline",
+    "architectureTitle": "Included pillars",
+    "architectureDescription": "Structure aligned with AGENTS.md to start building domain modules quickly.",
+    "pillars": {
+      "i18n": {
+        "title": "Native i18n",
+        "description": "Dynamic [lang] routes, proxy.ts redirect, and typed dictionaries for pt and en."
+      },
+      "providers": {
+        "title": "Centralized Providers",
+        "description": "ThemeProvider, QueryProvider, NetworkProvider, and Sonner Toaster."
+      },
+      "seo": {
+        "title": "Built-in SEO",
+        "description": "Metadata API with hreflang alternates, sitemap.ts, robots.ts, and JSON-LD."
+      },
+      "validation": {
+        "title": "Validation & Mocks",
+        "description": "Zod schemas, startup env validation, and Faker mock support."
+      }
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The requested resource could not be found.",
+    "backHome": "Back to home"
+  }
+}
